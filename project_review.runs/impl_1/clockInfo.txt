@@ -1,0 +1,10 @@
+-------------------------------------
+| Tool Version : Vivado v.2025.2
+| Date         : Wed Apr  8 17:21:00 2026
+| Host         : MPG-X870I-98X3D
+| Design       : design_1
+| Device       : xc7a200t-fbg484-2--
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
